@@ -1,0 +1,16 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "KinesisProducerAccess",
+            "Effect": "Allow",
+            "Action": [
+                "kinesis:PutRecord",
+                "kinesis:PutRecords",
+                "kinesis:DescribeStream",
+                "kinesis:DescribeStreamSummary"
+            ],
+            "Resource": "arn:aws:kinesis:us-east-1:YOUR_ACCOUNT_ID:stream/aditya-restaurant-event-stream"
+        }
+    ]
+}

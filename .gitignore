@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local / secret scripts
+aws-setup/python_producer/python_kinesis_producer.py
