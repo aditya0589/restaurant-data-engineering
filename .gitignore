@@ -224,3 +224,6 @@ __marimo__/
 
 # Local / secret scripts
 aws-setup/python_producer/python_kinesis_producer.py
+
+# Visual data prep pipelines (unsupported in Git folders)
+restaurant-transformations.dbpipeline.json
